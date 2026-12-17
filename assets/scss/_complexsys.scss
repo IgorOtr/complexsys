@@ -2008,3 +2008,26 @@ svg use {
         object-fit: cover;
     }
 }
+
+// Os itens herdavam margem vertical do template (espaço grande entre linhas)
+.cxs-service-index ul li,
+.cxs-faq-nav ul li { margin: 0; }
+
+// Mobile: índice de serviços e temas do FAQ em lista, um item por linha,
+// ocupando toda a largura da seção
+@media only screen and (max-width: 767px) {
+    .cxs-service-index ul,
+    .cxs-faq-page .section-inner .cxs-faq-nav ul {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 8px;
+        li { margin: 0; width: 100%; }
+    }
+    .cxs-service-index a,
+    .cxs-faq-page .section-inner .cxs-faq-nav a {
+        display: flex;
+        width: 100%;
+        padding: 14px 16px;
+    }
+    .cxs-faq-page .section-inner .cxs-faq-nav a { background: #fff; }
+}
