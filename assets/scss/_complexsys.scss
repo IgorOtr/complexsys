@@ -282,6 +282,10 @@ svg use {
             margin: 0;
             .left-area .text,
             .right-area .text {
+                // letter-spacing negativo + background-clip: text cortava a
+                // última letra; o padding devolve a área de pintura do glifo.
+                display: inline-block;
+                padding: 0 .1em;
                 background: linear-gradient(137.66deg, #3A3747 10%, $cxs-preto 80%);
                 -webkit-background-clip: text;
                 background-clip: text;
@@ -1422,17 +1426,7 @@ svg use {
         padding: 72px 24px 88px;
         border-color: $cxs-linha;
         text-align: center;
-        overflow: visible;
-        &::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            z-index: -1;
-            background-image: linear-gradient($cxs-linha 1px, transparent 1px), linear-gradient(90deg, $cxs-linha 1px, transparent 1px);
-            background-size: 56px 56px;
-            mask-image: radial-gradient(ellipse at center, #000 10%, transparent 70%);
-            -webkit-mask-image: radial-gradient(ellipse at center, #000 10%, transparent 70%);
-        }
+        overflow: hidden;
     }
     .cxs-page-sub {
         display: inline-block;
@@ -1464,6 +1458,7 @@ svg use {
         line-height: 1.05;
         letter-spacing: -0.03em;
         text-transform: none;
+        padding: 0 .06em .1em;
         background: linear-gradient(137.66deg, #3A3747 10%, $cxs-preto 70%);
         -webkit-background-clip: text;
         background-clip: text;
@@ -1953,5 +1948,20 @@ svg use {
         margin-right: 7px;
         vertical-align: -1px;
         background: $cxs-roxo;
+    }
+}
+
+// Quadriculado do template (bg-shape.svg) nos heros
+.cxs-hero .banner-content-area .bg-shape,
+.cxs-page-hero .banner-content-area .bg-shape {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    overflow: hidden;
+    pointer-events: none;
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
     }
 }
