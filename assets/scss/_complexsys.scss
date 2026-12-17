@@ -1434,23 +1434,6 @@ svg use {
             -webkit-mask-image: radial-gradient(ellipse at center, #000 10%, transparent 70%);
         }
     }
-    .cxs-breadcrumb ol {
-        display: flex;
-        justify-content: center;
-        gap: 8px;
-        margin: 0 0 40px;
-        font-size: 14px;
-        li {
-            color: var(--color-body-1);
-            & + li::before {
-                content: '/';
-                margin-right: 8px;
-                color: rgba(11, 11, 15, .35);
-            }
-            a { color: $cxs-roxo; font-weight: 500; }
-            &[aria-current] { color: var(--color-heading-1); font-weight: 500; }
-        }
-    }
     .cxs-page-sub {
         display: inline-block;
         position: relative;
@@ -1506,7 +1489,6 @@ svg use {
 @media only screen and (max-width: 767px) {
     .cxs-page-hero {
         .banner-content-area { padding: 40px 16px 56px; }
-        .cxs-breadcrumb ol { margin-bottom: 28px; }
         .desc { font-size: 17px; }
         .button-area {
             flex-direction: column;

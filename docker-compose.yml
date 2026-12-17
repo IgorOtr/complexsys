@@ -1,0 +1,8 @@
+# Deploy no Coolify: sem portas públicas; o domínio e o TLS são configurados
+# no serviço "web" dentro do Coolify (porta interna 80).
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "80"

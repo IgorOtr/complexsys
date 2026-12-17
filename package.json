@@ -7,7 +7,7 @@
     "build:css": "sass --no-source-map --style=compressed assets/scss/style.scss assets/css/style.css",
     "build": "npm run build:css",
     "watch": "sass --no-source-map --watch assets/scss/style.scss assets/css/style.css",
-    "dev": "python3 -m http.server 4173"
+    "dev": "node scripts/dev-server.mjs"
   },
   "devDependencies": {
     "sass": "^1.83.0"
