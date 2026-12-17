@@ -5,3 +5,6 @@ node_modules
 context.md
 Dockerfile
 docker-compose.yml
+docs
+README.md
+scripts

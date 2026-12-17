@@ -71,15 +71,100 @@
       });
     }
 
-    if (!reduceMotion && window.gsap && window.ScrollTrigger) {
+    if (reduceMotion || !window.gsap || !window.ScrollTrigger) {
+      // Sem animações: a lista de etapas aparece completa, sem o empilhamento do template
+      var steps = document.getElementById('como-trabalhamos');
+      if (steps) steps.classList.add('is-pinned');
+    } else {
       gsap.registerPlugin(ScrollTrigger);
-      if (document.querySelector('.scrollingtext-1')) {
-        gsap.to('.scrollingtext-1', {
-          xPercent: 12,
-          ease: 'none',
-          scrollTrigger: { trigger: '.scrollingtext-1', start: 'top bottom', end: 'bottom top', scrub: 1 }
+      var header = document.querySelector('.header-style-one');
+      // Espaço ocupado pelo header fixo (sticky com top negativo esconde a faixa superior)
+      var headerOffset = function () {
+        if (!header) return 0;
+        return header.offsetHeight + (parseFloat(getComputedStyle(header).top) || 0);
+      };
+      // Centraliza a seção na área visível abaixo do header; se não couber, prende no topo
+      var pinStart = function (el) {
+        return function () {
+          var free = window.innerHeight - headerOffset();
+          return el.offsetHeight < free
+            ? 'center ' + Math.round(headerOffset() + free / 2) + 'px'
+            : 'top ' + headerOffset() + 'px';
+        };
+      };
+      var mm = gsap.matchMedia();
+
+      // Como trabalhamos: a seção fica travada enquanto as etapas entram uma a uma.
+      // Só trava se couber inteira na tela; senão a lista aparece completa, sem efeito.
+      var processo = document.getElementById('como-trabalhamos');
+      if (processo) {
+        var setupProcesso = function () {
+          mm.add('(min-width: 992px)', function () {
+            processo.classList.add('is-pinned'); // desliga o sticky do template
+            if (processo.offsetHeight > window.innerHeight - headerOffset()) {
+              return function () { processo.classList.remove('is-pinned'); };
+            }
+            var steps = gsap.utils.toArray(processo.querySelectorAll('.working-process-wrapper'));
+            gsap.timeline({
+              scrollTrigger: {
+                trigger: processo,
+                start: pinStart(processo),
+                end: '+=' + (steps.length - 1) * 320,
+                pin: true,
+                refreshPriority: 1, // vem antes do marquee na página, inclusive ao recriar
+                scrub: 1,
+                anticipatePin: 1,
+                invalidateOnRefresh: true
+              }
+            }).fromTo(steps.slice(1),
+              { y: 80, autoAlpha: 0 },
+              { y: 0, autoAlpha: 1, ease: 'power2.out', stagger: 1, duration: 1 });
+            return function () { processo.classList.remove('is-pinned'); };
+          });
+        };
+        setupProcesso();
+        // Reavalia se a seção cabe na tela quando a janela muda de tamanho
+        var lastSize = window.innerWidth + 'x' + window.innerHeight;
+        var resizeTimer;
+        window.addEventListener('resize', function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(function () {
+            var size = window.innerWidth + 'x' + window.innerHeight;
+            if (size === lastSize) return;
+            lastSize = size;
+            mm.revert();
+            mm = gsap.matchMedia();
+            setupProcesso();
+            ScrollTrigger.sort();
+            ScrollTrigger.refresh();
+          }, 250);
         });
       }
+
+      // Pilares: a faixa fica travada enquanto as palavras deslizam
+      var marquee = document.querySelector('.cxs-marquee');
+      var track = marquee && marquee.querySelector('.scrollingtext-1');
+      if (track) {
+        // O texto repete 3 vezes; deslizar 1/3 dá a volta completa nas palavras
+        var cycle = function () { return track.scrollWidth / 3; };
+        gsap.to(track, {
+          x: function () { return -cycle(); },
+          ease: 'none',
+          scrollTrigger: {
+            trigger: marquee,
+            start: pinStart(marquee),
+            end: function () { return '+=' + Math.round(cycle() * 0.6); },
+            pin: true,
+            scrub: 1,
+            anticipatePin: 1,
+            invalidateOnRefresh: true
+          }
+        });
+      }
+
+      // Os pins precisam ser calculados na ordem em que aparecem na página
+      ScrollTrigger.sort();
+      ScrollTrigger.refresh();
     }
   });
 

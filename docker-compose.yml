@@ -1,8 +1,13 @@
-# Deploy no Coolify: sem portas públicas; o domínio e o TLS são configurados
-# no serviço "web" dentro do Coolify (porta interna 80).
+# Alternativa ao build pack "Dockerfile" no Coolify (ver docs/DEPLOY-COOLIFY.md).
+# Sem portas públicas: o proxy do Coolify cuida de 80/443, domínio e TLS.
+# Defina o domínio no serviço "web" e as variáveis na aba Environment Variables.
 services:
   web:
-    build: .
+    build:
+      context: .
+      args:
+        SITE_URL: ${SITE_URL:-}
+        SITE_NOINDEX: ${SITE_NOINDEX:-0}
     restart: unless-stopped
     expose:
       - "80"

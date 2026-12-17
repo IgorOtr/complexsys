@@ -622,6 +622,14 @@ svg use {
     }
 }
 
+// Com a seção travada pelo GSAP, o sticky do template não é mais necessário
+.wpr-working-process.is-pinned {
+    // Mais compacta para caber inteira na tela enquanto está travada
+    .section-inner { padding-top: 72px; padding-bottom: 72px; }
+    .working-process-left,
+    .working-process-wrapper { position: relative; top: auto; }
+}
+
 @media only screen and (max-width: 991px) {
     .wpr-working-process {
         .section-inner { padding: 64px 24px; }
