@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComplexSys | Software sob medida, automação e IA para empresas</title>
+    <meta name="description" content="A ComplexSys desenvolve software sob medida, automação e IA para resolver problemas operacionais e aumentar resultados. MVP em até 72h. Solicite um diagnóstico.">
+    <meta name="theme-color" content="#5B2BD9">
+    <link rel="canonical" href="https://[PREENCHER-DOMINIO]/">
+
+    <!-- Open Graph / redes sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="ComplexSys">
+    <meta property="og:title" content="ComplexSys | Software sob medida, automação e IA para empresas">
+    <meta property="og:description" content="Entendemos o problema do seu negócio e entregamos a solução: sistemas, automações e IA sob medida.">
+    <meta property="og:url" content="https://[PREENCHER-DOMINIO]/">
+    <meta property="og:image" content="https://[PREENCHER-DOMINIO]/assets/images/brand/og-complexsys.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo CXS da ComplexSys em branco sobre roxo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ComplexSys | Software sob medida, automação e IA para empresas">
+    <meta name="twitter:description" content="Entendemos o problema do seu negócio e entregamos a solução: sistemas, automações e IA sob medida.">
+    <meta name="twitter:image" content="https://[PREENCHER-DOMINIO]/assets/images/brand/og-complexsys.jpg">
+
+    <!-- Favicon CXS -->
+    <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/images/brand/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Urbanist:wght@500..700&display=swap">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/vendor/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Dados estruturados -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ComplexSys",
+        "url": "https://[PREENCHER-DOMINIO]/",
+        "logo": "https://[PREENCHER-DOMINIO]/assets/images/brand/icon-512.png",
+        "description": "Software sob medida, automação e IA aplicada para empresas."
+    }
+    </script>
+</head>
+
+<body class="home-bg main-home onepage overflow-x-visible">
+
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Ícones (sprite SVG) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none" aria-hidden="true">
+        <symbol id="i-chevron" viewBox="0 0 10 18"><path d="M1.08 0 0 1.08l7.71 7.71L0 16.5l1.08 1.08 8.25-8.25.51-.54-.51-.54L1.08 0Z" fill="currentColor"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="i-up" viewBox="0 0 16 16"><path d="M8 3.3 1.4 9.9l.7.7L8 4.7l5.9 5.9.7-.7L8 3.3Z" fill="currentColor"/></symbol>
+        <symbol id="i-manual" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></g></symbol>
+        <symbol id="i-sheet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9.5h17M3.5 15h17M9.5 4v16"/></g></symbol>
+        <symbol id="i-unplug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8 7.5 9.5a4 4 0 0 0 5.66 5.66L14.5 14"/><path d="M15 16l1.5-1.5a4 4 0 0 0-5.66-5.66L9.5 10" opacity=".35"/><path d="M4 4l3 3M20 20l-3-3"/></g></symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/><path d="M4 20 20 4"/></g></symbol>
+        <symbol id="i-data" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v6.5c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5V5.5M4.5 12v6.5C4.5 19.9 7.9 21 12 21s7.5-1.1 7.5-2.5V12"/></g></symbol>
+        <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M9 4.5a2 2 0 1 1 4 0V6h4v4h1.5a2 2 0 1 1 0 4H17v5.5H6V15H4.5a2 2 0 1 1 0-4H6V6h3V4.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+        <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g></symbol>
+        <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12l1-8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M11 3.5 12.8 9l5.7 2-5.7 2L11 18.5 9.2 13l-5.7-2 5.7-2L11 3.5Z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/></g></symbol>
+    </svg>
+
+    <!-- Header -->
+    <header class="header-style-one" id="topo">
+        <div class="header-top">
+            <div class="header-top-inner">
+                <p class="text">PARCEIRA TECNOLÓGICA PARA EMPRESAS <span>SOFTWARE · AUTOMAÇÃO · IA</span></p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="header-style-one-wrapper">
+                <div class="left-area square-dot">
+                    <div class="logo-area">
+                        <a href="#topo" class="logo" aria-label="ComplexSys, voltar ao início">
+                            <img src="assets/images/brand/cxs-logo-branco.svg" width="104" height="42" alt="ComplexSys">
+                        </a>
+                    </div>
+                    <span class="square-shape top-left"></span>
+                    <span class="square-shape bottom-left"></span>
+                    <span class="square-shape top-right"></span>
+                    <span class="square-shape bottom-right"></span>
+                </div>
+                <nav class="main-nav-area" aria-label="Navegação principal">
+                    <ul class="list-unstyled wpr-desktop-menu">
+                        <li class="menu-item"><a class="main-element" href="#problemas">PROBLEMAS</a></li>
+                        <li class="menu-item"><a class="main-element" href="#solucoes">SOLUÇÕES</a></li>
+                        <li class="menu-item"><a class="main-element" href="#como-trabalhamos">COMO TRABALHAMOS</a></li>
+                        <li class="menu-item"><a class="main-element" href="#prazos">PRAZOS</a></li>
+                        <li class="menu-item"><a class="main-element" href="#segmentos">SEGMENTOS</a></li>
+                        <li class="menu-item"><a class="main-element" href="#faq">FAQ</a></li>
+                    </ul>
+                </nav>
+                <div class="button-area-start square-dot">
+                    <a href="#diagnostico" class="wpr-btn btn-primary header-cta">
+                        <span class="d-none d-sm-inline">Solicitar diagnóstico</span>
+                        <span class="d-sm-none">Diagnóstico</span>
+                    </a>
+                    <button type="button" class="menu-btn d-flex d-lg-none" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="side-bar">
+                        <span class="line one"></span>
+                        <span class="line two"></span>
+                    </button>
+                    <span class="square-shape top-left"></span>
+                    <span class="square-shape bottom-left"></span>
+                    <span class="square-shape top-right"></span>
+                    <span class="square-shape bottom-right"></span>
+                </div>
+                <div id="side-bar" class="side-bar">
+                    <div class="sidebar-inner">
+                        <div class="mobile-menu-main">
+                            <nav class="nav-main mainmenu-nav" aria-label="Navegação mobile">
+                                <ul class="list-unstyled" id="mobile-menu">
+                                    <li class="menu-item"><a class="main-element" href="#problemas">Problemas</a></li>
+                                    <li class="menu-item"><a class="main-element" href="#solucoes">Soluções</a></li>
+                                    <li class="menu-item"><a class="main-element" href="#como-trabalhamos">Como trabalhamos</a></li>
+                                    <li class="menu-item"><a class="main-element" href="#prazos">Prazos</a></li>
+                                    <li class="menu-item"><a class="main-element" href="#segmentos">Segmentos</a></li>
+                                    <li class="menu-item"><a class="main-element" href="#faq">FAQ</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="button-area">
+                            <a href="#diagnostico" class="wpr-btn btn-primary">Solicitar diagnóstico</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- 1. Hero -->
+        <section class="wpr-banner-area cxs-hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="banner-content-area">
+                    <div class="top-shape wow fadeIn" data-wow-delay=".3s"></div>
+                    <div class="section-title" aria-hidden="true">
+                        <span class="left-area square-dot wow fadeInLeft" data-wow-delay=".3s">
+                            <span class="text">Software</span>
+                            <span class="square-shape top-right"></span>
+                            <span class="square-shape bottom-right"></span>
+                            <span class="arrow-track right">
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                            </span>
+                        </span>
+                        <span class="mid-icon wow scaleIn" data-wow-delay=".3s">
+                            <span class="inner">
+                                <img src="assets/images/brand/cxs-3d-roxo.webp" width="320" height="160" alt="" fetchpriority="high">
+                            </span>
+                        </span>
+                        <span class="right-area square-dot wow fadeInRight" data-wow-delay=".3s">
+                            <span class="arrow-track left">
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                                <span class="arrow"><svg><use href="#i-chevron"/></svg></span>
+                            </span>
+                            <span class="text">+ IA</span>
+                            <span class="square-shape top-left"></span>
+                            <span class="square-shape bottom-left"></span>
+                        </span>
+                    </div>
+                    <div class="text-area wow fadeInUp" data-wow-delay=".5s">
+                        <h1 id="hero-title" class="hero-title">Software sob medida e IA para resolver os problemas do seu negócio.</h1>
+                        <p class="desc">Entendemos sua operação, encontramos os gargalos e entregamos sistemas, automações e IA que reduzem retrabalho e aumentam resultados.</p>
+                        <div class="button-area">
+                            <a href="#diagnostico" class="wpr-btn btn-primary with-icon">
+                                <span class="inner" aria-hidden="true">
+                                    <span class="icon">
+                                        <span><svg><use href="#i-arrow"/></svg></span>
+                                        <span><svg><use href="#i-arrow"/></svg></span>
+                                        <span><svg><use href="#i-arrow"/></svg></span>
+                                        <span><svg><use href="#i-arrow"/></svg></span>
+                                        <span><svg><use href="#i-arrow"/></svg></span>
+                                    </span>
+                                </span>
+                                Solicitar diagnóstico
+                            </a>
+                            <a href="#solucoes" class="wpr-btn btn-white">Ver soluções</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Problemas que resolvemos -->
+        <section id="problemas" class="wpr-why-choose-us-area2 cxs-problems mb--16" aria-labelledby="problemas-title">
+            <div class="container">
+                <div class="section-inner border-1 bg-white">
+                    <div class="section-title-area">
+                        <p class="sub-title">PROBLEMAS QUE RESOLVEMOS</p>
+                        <h2 id="problemas-title" class="section-title second-font font-semi-bold text-normal">Sua operação ainda <br class="d-none d-md-block"> depende de esforço manual?</h2>
+                        <p class="desc">Se algum destes cenários é familiar, existe tempo e dinheiro a ganhar.</p>
+                    </div>
+                    <div class="bottom-content-area">
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".1s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-manual"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Processos manuais</h3>
+                                <p class="desc">Tarefas repetitivas consomem horas da equipe e abrem espaço para erros.</p>
+                            </div>
+                            <span class="square-shape top-left"></span>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".2s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-sheet"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Planilhas desconectadas</h3>
+                                <p class="desc">Informação espalhada em vários arquivos, sem uma versão confiável.</p>
+                            </div>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".3s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-unplug"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Sistemas que não conversam</h3>
+                                <p class="desc">O mesmo dado digitado duas vezes porque as ferramentas não se integram.</p>
+                            </div>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".1s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-eye"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Pouca visibilidade</h3>
+                                <p class="desc">Decisões tomadas sem números atualizados da operação.</p>
+                            </div>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".2s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-data"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Dados parados</h3>
+                                <p class="desc">Muito volume de informação e pouco aproveitamento para gerar decisões.</p>
+                            </div>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                        <div class="why-choose-wrapper2 square-dot wow fadeInUp" data-wow-delay=".3s">
+                            <div class="icon"><svg aria-hidden="true"><use href="#i-puzzle"/></svg></div>
+                            <div class="text">
+                                <h3 class="h6 title second-font font-semi-bold text-normal">Sistema que não se encaixa</h3>
+                                <p class="desc">Software pronto que obriga a empresa a se adaptar a ele.</p>
+                            </div>
+                            <span class="square-shape top-right"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Soluções -->
+        <section id="solucoes" class="wpr-services-area cxs-services mb--16" aria-labelledby="solucoes-title">
+            <div class="container">
+                <div class="section-inner bg-white border-1">
+                    <div class="section-top-area">
+                        <div class="section-title-area center-style">
+                            <p class="sub-title">SOLUÇÕES</p>
+                            <h2 id="solucoes-title" class="section-title second-font font-semi-bold text-normal">Tecnologia a serviço <br class="d-none d-md-block"> do seu resultado</h2>
+                            <p class="desc">Oito frentes para resolver o problema certo, do jeito certo.</p>
+                        </div>
+                    </div>
+                    <div class="section-bottom-content square-dot">
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">SOFTWARE SOB MEDIDA</h3>
+                                    <p class="desc">Um sistema que segue o seu processo, sem adaptações forçadas.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>01</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">PLATAFORMAS SAAS</h3>
+                                    <p class="desc">Transforme o conhecimento do seu negócio em um produto digital com receita recorrente.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>02</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">SISTEMAS DE GESTÃO</h3>
+                                    <p class="desc">Administrativo, financeiro, comercial e logístico com controle em um só lugar.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>03</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">AUTOMAÇÃO DE PROCESSOS</h3>
+                                    <p class="desc">Tarefas repetitivas rodando sozinhas. Menos erro, mais tempo para a equipe.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>04</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">IA APLICADA AOS NEGÓCIOS</h3>
+                                    <p class="desc">Análise de dados e documentos que vira insight para decidir melhor e mais rápido.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>05</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">CONSULTORIA EM IA</h3>
+                                    <p class="desc">Descubra onde a IA gera retorno no seu negócio e implemente com segurança.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>06</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">APLICATIVOS MOBILE</h3>
+                                    <p class="desc">Equipe e clientes conectados à sua operação pelo celular.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>07</span></div>
+                            </div>
+                        </article>
+                        <article class="service-wrapper">
+                            <div class="content">
+                                <div class="top">
+                                    <h3 class="tag">INTEGRAÇÕES E APIS</h3>
+                                    <p class="desc">Seus sistemas trocando dados entre si, sem digitação dupla.</p>
+                                </div>
+                                <div class="mid" aria-hidden="true"><span>08</span></div>
+                            </div>
+                        </article>
+                        <span class="square-shape top-left"></span>
+                        <span class="square-shape top-right"></span>
+                    </div>
+                    <div class="cxs-services-note">
+                        <svg aria-hidden="true"><use href="#i-check"/></svg>
+                        <p><strong>Toda entrega inclui treinamento da equipe</strong>, para que a solução seja usada com autonomia desde o primeiro dia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Como trabalhamos -->
+        <section id="como-trabalhamos" class="wpr-working-process mb--16" aria-labelledby="processo-title">
+            <div class="container">
+                <div class="section-inner bg-white border-1">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="working-process-left">
+                                <div class="section-title-area">
+                                    <p class="sub-title">COMO TRABALHAMOS</p>
+                                    <h2 id="processo-title" class="section-title second-font font-semi-bold text-normal">Primeiro o problema. <br> Depois a solução.</h2>
+                                </div>
+                                <div class="text-area">
+                                    <p class="desc">Não começamos pelo código. Começamos entendendo o seu negócio, para construir só o que gera resultado.</p>
+                                    <a href="#diagnostico" class="wpr-btn btn-primary">Solicitar diagnóstico</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <ol class="right-content-area list-unstyled">
+                                <li class="working-process-wrapper">
+                                    <div class="content-area">
+                                        <div class="number" aria-hidden="true">//01</div>
+                                        <div class="wrapper-content">
+                                            <h3 class="title second-font h6">Diagnóstico</h3>
+                                            <p class="desc">Entendemos sua operação, os gargalos e os objetivos do negócio.</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="working-process-wrapper">
+                                    <div class="content-area">
+                                        <div class="number" aria-hidden="true">//02</div>
+                                        <div class="wrapper-content">
+                                            <h3 class="title second-font h6">Proposta</h3>
+                                            <p class="desc">Apresentamos a solução recomendada, com escopo, prazo e investimento claros.</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="working-process-wrapper">
+                                    <div class="content-area">
+                                        <div class="number" aria-hidden="true">//03</div>
+                                        <div class="wrapper-content">
+                                            <h3 class="title second-font h6">Desenvolvimento</h3>
+                                            <p class="desc">Construímos em ciclos curtos, com entregas que você acompanha e valida.</p>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="working-process-wrapper">
+                                    <div class="content-area">
+                                        <div class="number" aria-hidden="true">//04</div>
+                                        <div class="wrapper-content">
+                                            <h3 class="title second-font h6">Entrega e treinamento</h3>
+                                            <p class="desc">Colocamos a solução em uso e treinamos sua equipe para operar com autonomia.</p>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Prazos -->
+        <section id="prazos" class="cxs-deadlines mb--16" aria-labelledby="prazos-title">
+            <div class="container">
+                <div class="section-inner border-1">
+                    <div class="section-title-area center-style">
+                        <p class="sub-title">PRAZOS</p>
+                        <h2 id="prazos-title" class="section-title second-font font-semi-bold text-normal">Velocidade para validar. <br class="d-none d-md-block"> Agilidade para entregar.</h2>
+                    </div>
+                    <div class="cxs-deadlines-grid">
+                        <div class="cxs-deadline square-dot wow fadeInUp" data-wow-delay=".1s">
+                            <p class="cxs-deadline-label">MVP FUNCIONAL</p>
+                            <p class="cxs-deadline-value"><span class="cxs-deadline-prefix">até</span> 72<span>h</span></p>
+                            <p class="desc">Uma primeira versão utilizável para testar a ideia na prática, antes de investir no projeto todo.</p>
+                            <span class="square-shape top-left"></span>
+                            <span class="square-shape top-right"></span>
+                            <span class="square-shape bottom-left"></span>
+                            <span class="square-shape bottom-right"></span>
+                        </div>
+                        <div class="cxs-deadline square-dot wow fadeInUp" data-wow-delay=".2s">
+                            <p class="cxs-deadline-label">PROJETO COMPLETO</p>
+                            <p class="cxs-deadline-value"><span class="cxs-deadline-prefix">até</span> 20<span> dias</span></p>
+                            <p class="desc">A solução pronta para operar, com a equipe treinada para usar.</p>
+                            <span class="square-shape top-left"></span>
+                            <span class="square-shape top-right"></span>
+                            <span class="square-shape bottom-left"></span>
+                            <span class="square-shape bottom-right"></span>
+                        </div>
+                    </div>
+                    <p class="cxs-deadlines-note">Prazos de referência, confirmados após análise do escopo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Pilares -->
+        <section class="wpr-marquee-area cxs-marquee mb--16" aria-hidden="true">
+            <div class="container">
+                <div class="section-inner overflow-hidden border-1">
+                    <div class="text-wrapper first-text">
+                        <div class="text-split scrollingtext-1">
+                            <p class="title">
+                                Personalização <span><svg><use href="#i-arrow"/></svg></span>
+                                Agilidade <span><svg><use href="#i-arrow"/></svg></span>
+                                Inovação <span><svg><use href="#i-arrow"/></svg></span>
+                                Personalização <span><svg><use href="#i-arrow"/></svg></span>
+                                Agilidade <span><svg><use href="#i-arrow"/></svg></span>
+                                Inovação <span><svg><use href="#i-arrow"/></svg></span>
+                                Personalização <span><svg><use href="#i-arrow"/></svg></span>
+                                Agilidade <span><svg><use href="#i-arrow"/></svg></span>
+                                Inovação <span><svg><use href="#i-arrow"/></svg></span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pilares" class="wpr-why-choose-us-area cxs-pillars mb--16" aria-labelledby="pilares-title">
+            <div class="container">
+                <div class="section-inner bg-white border-1">
+                    <div class="wpr-content-area">
+                        <div class="row justify-content-center">
+                            <div class="col-xl-10">
+                                <div class="content-inner">
+                                    <div class="section-title-area center-style">
+                                        <p class="sub-title">PILARES</p>
+                                        <h2 id="pilares-title" class="section-title second-font font-semi-bold text-normal">Parceira tecnológica, <br class="d-none d-md-block"> não fábrica de sites</h2>
+                                    </div>
+
+                                    <div class="cxs-pillars-grid">
+                                        <div class="cxs-pillar wow fadeInUp" data-wow-delay=".1s">
+                                            <div class="icon"><svg aria-hidden="true"><use href="#i-target"/></svg></div>
+                                            <h3 class="h6 second-font font-semi-bold">Personalização</h3>
+                                            <p class="desc">Cada solução nasce do seu processo, das suas regras e dos seus objetivos.</p>
+                                        </div>
+                                        <div class="cxs-pillar wow fadeInUp" data-wow-delay=".2s">
+                                            <div class="icon"><svg aria-hidden="true"><use href="#i-zap"/></svg></div>
+                                            <h3 class="h6 second-font font-semi-bold">Agilidade</h3>
+                                            <p class="desc">Ciclos curtos e entregas frequentes para você ver valor desde o início.</p>
+                                        </div>
+                                        <div class="cxs-pillar wow fadeInUp" data-wow-delay=".3s">
+                                            <div class="icon"><svg aria-hidden="true"><use href="#i-spark"/></svg></div>
+                                            <h3 class="h6 second-font font-semi-bold">Inovação</h3>
+                                            <p class="desc">Automação e IA aplicadas onde geram ganho real, não por modismo.</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="row g-4 cxs-compare">
+                                        <div class="col-md-6">
+                                            <div class="why-choose-wrapper">
+                                                <div class="wrapper-header">
+                                                    <h3 class="title second-font font-semi-bold text-normal">Fornecedor <span>tradicional</span></h3>
+                                                </div>
+                                                <ul class="wrapper-list">
+                                                    <li><svg aria-hidden="true"><use href="#i-x"/></svg> Começa pela tecnologia</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-x"/></svg> Entrega só o que foi pedido</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-x"/></svg> Solução genérica, igual para todos</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-x"/></svg> Meses até a primeira entrega</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-x"/></svg> Entrega e deixa a equipe sozinha</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="why-choose-wrapper">
+                                                <div class="wrapper-header two">
+                                                    <h3 class="logo">
+                                                        <img src="assets/images/brand/cxs-logo-branco.svg" width="96" height="39" alt="ComplexSys">
+                                                    </h3>
+                                                </div>
+                                                <ul class="wrapper-list two">
+                                                    <li><svg aria-hidden="true"><use href="#i-check"/></svg> Começa pelo problema do negócio</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-check"/></svg> Propõe o que gera resultado</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-check"/></svg> Solução feita para o seu processo</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-check"/></svg> Entregas rápidas e frequentes</li>
+                                                    <li><svg aria-hidden="true"><use href="#i-check"/></svg> Treina sua equipe após a entrega</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Segmentos -->
+        <section id="segmentos" class="cxs-segments mb--16" aria-labelledby="segmentos-title">
+            <div class="container">
+                <div class="section-inner bg-white border-1">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-5">
+                            <div class="section-title-area">
+                                <p class="sub-title">SEGMENTOS ATENDIDOS</p>
+                                <h2 id="segmentos-title" class="section-title second-font font-semi-bold text-normal">Para empresas de qualquer segmento</h2>
+                                <p class="desc">Onde há processo manual, planilha solta ou dado sem uso, existe oportunidade de ganho.</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <ul class="cxs-segments-list">
+                                <li>Indústria</li>
+                                <li>Engenharia</li>
+                                <li>Comércio</li>
+                                <li>Serviços</li>
+                                <li>Clínicas</li>
+                                <li>Educação</li>
+                                <li>Logística</li>
+                                <li>Construção</li>
+                                <li class="is-more">E outros segmentos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FAQ -->
+        <section id="faq" class="wpr-faq-area mb--16" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-inner bg-white border-1">
+                    <div class="section-content-area">
+                        <div class="section-title-area center-style">
+                            <p class="sub-title">FAQ</p>
+                            <h2 id="faq-title" class="section-title second-font font-semi-bold text-normal">Perguntas frequentes</h2>
+                        </div>
+                        <div class="accordion-one" id="faq-list">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h1">
+                                    <button class="accordion-button" type="button" aria-expanded="true" aria-controls="faq-c1">O que é o diagnóstico?</button>
+                                </h3>
+                                <div id="faq-c1" class="accordion-collapse collapse show" role="region" aria-labelledby="faq-h1">
+                                    <div class="accordion-body">
+                                        <p class="desc">Uma conversa para entender sua operação, seus gargalos e seus objetivos. A partir dela, indicamos o caminho e montamos a proposta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h2">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c2">Em quanto tempo recebo a solução?</button>
+                                </h3>
+                                <div id="faq-c2" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h2">
+                                    <div class="accordion-body">
+                                        <p class="desc">Entregamos MVPs funcionais em até 72 horas e projetos completos em até 20 dias. São prazos de referência, confirmados após análise do escopo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h3">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c3">Preciso entender de tecnologia para contratar?</button>
+                                </h3>
+                                <div id="faq-c3" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h3">
+                                    <div class="accordion-body">
+                                        <p class="desc">Não. Você explica o problema do negócio e nós cuidamos da parte técnica, com linguagem clara em todas as etapas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h4">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c4">Vocês atendem empresas do meu segmento?</button>
+                                </h3>
+                                <div id="faq-c4" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h4">
+                                    <div class="accordion-body">
+                                        <p class="desc">Atendemos empresas de qualquer segmento que queiram organizar processos, integrar sistemas, aproveitar dados ou usar IA.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h5">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c5">É possível integrar com os sistemas que já usamos?</button>
+                                </h3>
+                                <div id="faq-c5" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h5">
+                                    <div class="accordion-body">
+                                        <p class="desc">Na maioria dos casos, sim. Avaliamos no diagnóstico como conectar ERPs, CRMs, planilhas e outras ferramentas por meio de APIs e integrações.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h6">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c6">Minha equipe recebe treinamento?</button>
+                                </h3>
+                                <div id="faq-c6" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h6">
+                                    <div class="accordion-body">
+                                        <p class="desc">Sim. Toda entrega inclui treinamento para que a equipe use a solução com autonomia.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faq-h7">
+                                    <button class="accordion-button collapsed" type="button" aria-expanded="false" aria-controls="faq-c7">Quanto custa um projeto?</button>
+                                </h3>
+                                <div id="faq-c7" class="accordion-collapse collapse" role="region" aria-labelledby="faq-h7">
+                                    <div class="accordion-body">
+                                        <p class="desc">Depende do escopo. Após o diagnóstico, você recebe uma proposta com escopo, prazo e investimento definidos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="wpr-cta-area cxs-cta mb--16" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="section-inner border-1">
+                    <div class="section-title-area">
+                        <h2 id="cta-title" class="section-title">Vamos resolver <br> o seu desafio?</h2>
+                        <div class="arrow-track right" aria-hidden="true">
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                        </div>
+                        <div class="arrow-track left" aria-hidden="true">
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                            <div class="arrow"><svg><use href="#i-chevron"/></svg></div>
+                        </div>
+                        <p class="cxs-cta-text">Conte o problema. Nós mostramos o caminho.</p>
+                        <a href="#diagnostico" class="wpr-btn">Solicitar diagnóstico</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Formulário de diagnóstico -->
+        <section id="diagnostico" class="wpr-contact-area cxs-contact mb--16" aria-labelledby="diagnostico-title">
+            <div class="container">
+                <div class="section-inner">
+                    <div class="left-content-area">
+                        <div class="cxs-contact-intro">
+                            <p class="sub-title">DIAGNÓSTICO</p>
+                            <h2 id="diagnostico-title" class="second-font">Conte o seu desafio. <br> Nós retornamos com o caminho.</h2>
+                            <p class="desc">Preencha o formulário e entraremos em contato para agendar uma conversa sobre sua operação.</p>
+                        </div>
+                        <div class="get-in-touch">
+                            <p class="sub-title">CONTATO</p>
+                            <ul>
+                                <li><a href="mailto:[PREENCHER-EMAIL]" data-placeholder="email">[PREENCHER] e-mail</a></li>
+                                <li><a href="https://wa.me/[PREENCHER-WHATSAPP]" data-placeholder="whatsapp" rel="noopener">[PREENCHER] WhatsApp</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="contact-form-area">
+                        <!-- [PREENCHER] data-endpoint: URL que recebe o POST (ex.: Formspree, webhook do CRM). Vazio = só confirma na tela. -->
+                        <form id="diagnostico-form" data-endpoint="" novalidate>
+                            <div class="single-input">
+                                <label for="f-nome">/SEU NOME *</label>
+                                <input type="text" id="f-nome" name="nome" autocomplete="name" placeholder="Nome completo" required minlength="3" aria-describedby="f-nome-erro">
+                                <p class="field-error" id="f-nome-erro"></p>
+                            </div>
+                            <div class="single-input">
+                                <label for="f-empresa">/EMPRESA *</label>
+                                <input type="text" id="f-empresa" name="empresa" autocomplete="organization" placeholder="Nome da empresa" required minlength="2" aria-describedby="f-empresa-erro">
+                                <p class="field-error" id="f-empresa-erro"></p>
+                            </div>
+                            <div class="single-input">
+                                <label for="f-email">/E-MAIL *</label>
+                                <input type="email" id="f-email" name="email" autocomplete="email" placeholder="voce@empresa.com.br" required aria-describedby="f-email-erro">
+                                <p class="field-error" id="f-email-erro"></p>
+                            </div>
+                            <div class="single-input">
+                                <label for="f-whatsapp">/WHATSAPP *</label>
+                                <input type="tel" id="f-whatsapp" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(00) 00000-0000" required aria-describedby="f-whatsapp-erro">
+                                <p class="field-error" id="f-whatsapp-erro"></p>
+                            </div>
+                            <div class="single-input">
+                                <label for="f-desafio">/QUAL É O SEU DESAFIO? *</label>
+                                <textarea id="f-desafio" name="desafio" placeholder="Ex.: controlamos pedidos em planilhas e perdemos tempo conferindo dados." required minlength="20" aria-describedby="f-desafio-erro"></textarea>
+                                <p class="field-error" id="f-desafio-erro"></p>
+                            </div>
+                            <p class="cxs-form-privacy">Usamos seus dados apenas para responder a esta solicitação.</p>
+                            <div class="form-btn-area">
+                                <button type="submit" class="wpr-btn btn-primary">Solicitar diagnóstico</button>
+                            </div>
+                            <div id="form-status" class="cxs-form-status" role="status" aria-live="polite" tabindex="-1"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 10. Rodapé -->
+    <footer class="wpr-footer-area cxs-footer">
+        <div class="container">
+            <div class="section-inner border-1 bg-white">
+                <nav class="footer-top" aria-label="Links do rodapé">
+                    <ul>
+                        <li><a href="#solucoes">Soluções</a></li>
+                        <li class="square-dot" aria-hidden="true"></li>
+                        <li><a href="#como-trabalhamos">Como trabalhamos</a></li>
+                        <li class="square-dot" aria-hidden="true"></li>
+                        <li><a href="#prazos">Prazos</a></li>
+                        <li class="square-dot" aria-hidden="true"></li>
+                        <li><a href="#diagnostico">Diagnóstico</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-logo-area square-dot">
+                    <a href="#topo" class="cxs-footer-logo" aria-label="ComplexSys, voltar ao início">
+                        <img src="assets/images/brand/cxs-logo-branco.svg" width="278" height="112" alt="ComplexSys" loading="lazy">
+                    </a>
+                    <p class="cxs-footer-tagline">Software sob medida, automação e IA para empresas.</p>
+                    <span class="square-shape top-left"></span>
+                    <span class="square-shape top-right"></span>
+                    <span class="square-shape bottom-left"></span>
+                    <span class="square-shape bottom-right"></span>
+                </div>
+                <div class="cxs-footer-contacts">
+                    <div>
+                        <p class="label">E-MAIL</p>
+                        <a href="mailto:[PREENCHER-EMAIL]" data-placeholder="email">[PREENCHER]</a>
+                    </div>
+                    <div>
+                        <p class="label">WHATSAPP</p>
+                        <a href="https://wa.me/[PREENCHER-WHATSAPP]" data-placeholder="whatsapp" rel="noopener">[PREENCHER]</a>
+                    </div>
+                    <div>
+                        <p class="label">ENDEREÇO</p>
+                        <address data-placeholder="endereco">[PREENCHER]</address>
+                    </div>
+                    <div>
+                        <p class="label">CNPJ</p>
+                        <p data-placeholder="cnpj">[PREENCHER]</p>
+                    </div>
+                </div>
+                <div class="copyright-area">
+                    <div class="left-social-area">
+                        <ul>
+                            <li><a href="[PREENCHER-LINKEDIN]" data-placeholder="linkedin" rel="noopener">LinkedIn</a></li>
+                            <li><a href="[PREENCHER-INSTAGRAM]" data-placeholder="instagram" rel="noopener">Instagram</a></li>
+                        </ul>
+                    </div>
+                    <p class="copyright">© <span id="ano">2026</span> ComplexSys. Todos os direitos reservados.</p>
+                    <a href="#topo" class="scroll-top-btn">
+                        Voltar ao topo
+                        <svg width="16" height="16" aria-hidden="true"><use href="#i-up"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/vendor/gsap.min.js"></script>
+    <script defer src="assets/js/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="assets/js/vendor/wow.min.js"></script>
+    <script defer src="assets/js/main.js"></script>
+</body>
+
+</html>
