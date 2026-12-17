@@ -38,9 +38,8 @@
     });
   }
 
-  /* FAQ: um item aberto por vez */
-  var faq = document.getElementById('faq-list');
-  if (faq) {
+  /* FAQ: um item aberto por vez em cada lista */
+  document.querySelectorAll('.accordion-one').forEach(function (faq) {
     faq.addEventListener('click', function (e) {
       var btn = e.target.closest('.accordion-button');
       if (!btn) return;
@@ -60,7 +59,7 @@
         panel.classList.add('show');
       }
     });
-  }
+  });
 
   /* Animações do template: WOW (entrada) e marquee reativo ao scroll (GSAP) */
   window.addEventListener('DOMContentLoaded', function () {
