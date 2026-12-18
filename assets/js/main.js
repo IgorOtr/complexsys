@@ -280,7 +280,7 @@
         success();
       })
       .catch(function () {
-        showStatus('error', '<strong>Não foi possível enviar.</strong>Tente novamente em instantes ou fale conosco pelo WhatsApp.');
+        showStatus('error', '<strong>Não foi possível enviar.</strong>Tente novamente em instantes ou fale conosco por e-mail.');
       })
       .finally(function () {
         submitBtn.disabled = false;

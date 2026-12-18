@@ -1199,7 +1199,7 @@ svg use {
     }
     .cxs-footer-contacts {
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         border-bottom: 1px solid $cxs-linha;
         > div {
             padding: 32px 56px 32px 32px;
@@ -1819,7 +1819,7 @@ svg use {
 .cxs-channels {
     .cxs-channels-list {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1fr);
         margin: 0;
         li {
             padding: 40px 40px 36px;
