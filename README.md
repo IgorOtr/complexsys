@@ -17,6 +17,16 @@ O tema da marca está em `assets/scss/_complexsys.scss`. O `assets/css/style.css
 
 Header e rodapé estão repetidos em cada página HTML: ao mudar um link do menu, altere as cinco páginas.
 
+### Testar o formulário
+
+O `npm run dev` não executa PHP. Para testar o envio, use o Docker (nenhum e-mail real é enviado):
+
+```bash
+docker compose -f docker-compose.dev.yml up --build
+```
+
+Site em http://localhost:8080 e e-mails recebidos em http://localhost:8025.
+
 ## Estrutura
 
 | Caminho | Conteúdo |
@@ -25,8 +35,9 @@ Header e rodapé estão repetidos em cada página HTML: ao mudar um link do menu
 | `assets/scss/` | SCSS do template + `_complexsys.scss` |
 | `assets/js/main.js` | Menu mobile, FAQ, animações e formulário |
 | `deploy/nginx.conf` | Rotas limpas, 404, gzip, cache e headers |
+| `api/contato.php` | Envio do formulário por SMTP (PHPMailer) |
 | `scripts/dev-server.mjs` | Servidor local com as regras do nginx |
-| `Dockerfile`, `docker-compose.yml` | Imagem de produção (nginx) |
+| `Dockerfile`, `docker-compose.yml` | Imagem de produção (nginx + PHP-FPM) |
 
 ## Deploy
 

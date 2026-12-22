@@ -147,7 +147,7 @@
                 <div class="banner-content-area">
                     <p class="cxs-page-sub">CONTATO</p>
                     <h1 id="page-title" class="cxs-page-title wow fadeInUp" data-wow-delay=".1s">Vamos conversar sobre o seu desafio</h1>
-                    <p class="desc wow fadeInUp" data-wow-delay=".2s">Preencha o formulário ou fale direto pelos nossos canais. O primeiro passo é entender a sua operação.</p>
+                    <p class="desc wow fadeInUp" data-wow-delay=".2s">Preencha o formulário e nós retornamos. O primeiro passo é entender a sua operação.</p>
                     <div class="bg-shape" aria-hidden="true">
                         <img src="/assets/images/shapes/bg-grid.svg" width="1408" height="800" alt="">
                     </div>
@@ -166,8 +166,9 @@
                         </div>
                     </div>
                     <div class="contact-form-area">
-                        <!-- [PREENCHER] data-endpoint: URL que recebe o POST (ex.: Formspree, webhook do CRM). Vazio = só confirma na tela. -->
-                        <form id="diagnostico-form" data-endpoint="" novalidate>
+                        <form id="diagnostico-form" data-endpoint="/api/contato" method="post" novalidate>
+                            <!-- Armadilha para robôs: invisível para pessoas -->
+                            <div hidden><input type="text" name="cxs_extra" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
                             <div class="single-input">
                                 <label for="f-nome">/SEU NOME *</label>
                                 <input type="text" id="f-nome" name="nome" autocomplete="name" placeholder="Nome completo" required minlength="3" aria-describedby="f-nome-erro">
@@ -190,7 +191,7 @@
                             </div>
                             <div class="single-input">
                                 <label for="f-desafio">/QUAL É O SEU DESAFIO? *</label>
-                                <textarea id="f-desafio" name="desafio" placeholder="Ex.: controlamos pedidos em planilhas e perdemos tempo conferindo dados." required minlength="20" aria-describedby="f-desafio-erro"></textarea>
+                                <textarea id="f-desafio" name="desafio" placeholder="Ex.: controlamos pedidos em planilhas e perdemos tempo conferindo dados." required minlength="20" maxlength="5000" aria-describedby="f-desafio-erro"></textarea>
                                 <p class="field-error" id="f-desafio-erro"></p>
                             </div>
                             <p class="cxs-form-privacy">Usamos seus dados apenas para responder a esta solicitação.</p>

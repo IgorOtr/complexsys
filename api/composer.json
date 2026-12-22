@@ -1,0 +1,14 @@
+{
+    "name": "complexsys/api",
+    "description": "Envio do formulário de diagnóstico",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "config": {
+        "platform": {
+            "php": "8.4.0"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+# Teste local do formulário: site em http://localhost:8080 e caixa de entrada
+# de mentira (Mailpit) em http://localhost:8025. Nenhum e-mail real é enviado.
+#   docker compose -f docker-compose.dev.yml up --build
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      SMTP_SECURE: none
+      MAIL_FROM: site@complexsys.test
+      MAIL_TO: contato@complexsys.test
+    depends_on:
+      - mailpit
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "127.0.0.1:8025:8025"

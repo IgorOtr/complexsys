@@ -232,6 +232,18 @@
     });
   });
 
+  // Erros apontados pelo servidor aparecem no próprio campo
+  function showServerErrors(campos) {
+    var names = Object.keys(campos).filter(function (name) { return rules[name]; });
+    if (!names.length) throw new Error('422');
+    names.forEach(function (name) {
+      var field = form.elements[name];
+      field.setAttribute('aria-invalid', 'true');
+      document.getElementById(field.getAttribute('aria-describedby')).textContent = campos[name];
+    });
+    form.elements[names[0]].focus();
+  }
+
   function showStatus(type, html) {
     statusBox.className = 'cxs-form-status is-' + type;
     statusBox.innerHTML = html;
@@ -253,7 +265,7 @@
     }
 
     var submitBtn = form.querySelector('button[type="submit"]');
-    var endpoint = form.getAttribute('data-endpoint'); // [PREENCHER] URL de envio (ex.: Formspree ou webhook)
+    var endpoint = form.getAttribute('data-endpoint');
     var data = {};
     Object.keys(rules).forEach(function (name) { data[name] = form.elements[name].value.trim(); });
 
@@ -262,27 +274,36 @@
       showStatus('success', '<strong>Solicitação enviada!</strong>Obrigado, ' + escapeHtml(data.nome.split(' ')[0]) + '. Vamos analisar o seu desafio e retornar pelo e-mail ou WhatsApp informado.');
     }
 
-    if (!endpoint) {
-      // Sem endpoint configurado ainda: confirma para o usuário sem enviar.
-      success();
-      return;
-    }
+    data.cxs_extra = form.elements.cxs_extra.value;
 
     submitBtn.disabled = true;
     submitBtn.textContent = 'Enviando...';
+    // Envio em segundo plano: a página não recarrega; desiste após 45 s
+    var abort = new AbortController();
+    var timer = setTimeout(function () { abort.abort(); }, 45000);
     fetch(endpoint, {
       method: 'POST',
+      signal: abort.signal,
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(data)
     })
       .then(function (res) {
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        success();
+        if (res.ok) return success();
+        if (res.status === 429) {
+          showStatus('error', '<strong>Muitas tentativas seguidas.</strong>Aguarde um minuto e envie de novo.');
+          return;
+        }
+        if (res.status === 422) {
+          return res.json().then(function (body) { showServerErrors(body.campos || {}); });
+        }
+        throw new Error('HTTP ' + res.status);
       })
       .catch(function () {
+        // Os dados continuam preenchidos para uma nova tentativa
         showStatus('error', '<strong>Não foi possível enviar.</strong>Tente novamente em instantes.');
       })
       .finally(function () {
+        clearTimeout(timer);
         submitBtn.disabled = false;
         submitBtn.textContent = 'Solicitar diagnóstico';
       });

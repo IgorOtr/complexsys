@@ -55,6 +55,25 @@ Em **Environment Variables**, crie as duas variáveis marcando **Build Variable*
 
 Se `SITE_URL` ficar vazio, o build avisa no log e as tags de SEO continuam com `[PREENCHER-DOMINIO]`.
 
+### E-mail do formulário (SMTP)
+
+O formulário envia para `/api/contato`, que dispara o e-mail com PHPMailer. Crie estas variáveis **sem** marcar Build Variable (são usadas com o site no ar e não devem ficar gravadas na imagem):
+
+| Variável | Exemplo | Para quê |
+|---|---|---|
+| `SMTP_HOST` | `smtp.seuprovedor.com` | Servidor SMTP. Obrigatória. |
+| `SMTP_PORT` | `587` | `587` (padrão) ou `465`. |
+| `SMTP_SECURE` | `tls` | `tls` para 587, `ssl` para 465. Vazio: escolhe pela porta. |
+| `SMTP_USER` | `site@seudominio.com.br` | Usuário do SMTP. |
+| `SMTP_PASS` | *(senha)* | Senha do SMTP. No Gmail, use uma senha de app. |
+| `MAIL_TO` | `contato@seudominio.com.br` | Quem recebe as solicitações. Aceita vários, separados por vírgula. Obrigatória. |
+| `MAIL_FROM` | `site@seudominio.com.br` | Remetente. Vazio: usa `SMTP_USER`. Precisa ser um endereço autorizado pelo provedor. |
+| `MAIL_FROM_NAME` | `Site ComplexSys` | Nome do remetente (opcional). |
+
+Sem `SMTP_HOST` e `MAIL_TO`, o site funciona, mas o formulário mostra erro ao enviar. Falhas de envio aparecem nos logs do container com o prefixo `[contato]`.
+
+Para não cair no spam, configure SPF e DKIM do provedor no DNS do domínio do remetente.
+
 ## 5. Deploy
 
 1. Clique em **Deploy**. No log do build devem aparecer `SITE_URL aplicado: ...` e `nginx: configuration file ... test is successful`.
@@ -86,4 +105,4 @@ git subtree push --prefix=Pessoais/complexsys https://github.com/IgorOtr/complex
 
 ## Antes de publicar
 
-Ainda há placeholders `[PREENCHER]` no conteúdo: o endpoint do formulário (`data-endpoint` no `<form id="diagnostico-form">`, em `index.html` e `contato.html`). Sem endpoint, o formulário só mostra a confirmação na tela e **não envia os dados**.
+Configure as variáveis de SMTP (seção 4) e envie um teste pelo formulário de `/contato`.

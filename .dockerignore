@@ -8,3 +8,6 @@ docker-compose.yml
 docs
 README.md
 scripts
+api/vendor/
+.env
+docker-compose.dev.yml
