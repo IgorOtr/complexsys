@@ -86,4 +86,4 @@ git subtree push --prefix=Pessoais/complexsys https://github.com/IgorOtr/complex
 
 ## Antes de publicar
 
-Ainda há placeholders `[PREENCHER]` no conteúdo: o link do Instagram e o endpoint do formulário (`data-endpoint` no `<form id="diagnostico-form">`, em `index.html` e `contato.html`). Sem endpoint, o formulário só mostra a confirmação na tela e **não envia os dados**.
+Ainda há placeholders `[PREENCHER]` no conteúdo: o endpoint do formulário (`data-endpoint` no `<form id="diagnostico-form">`, em `index.html` e `contato.html`). Sem endpoint, o formulário só mostra a confirmação na tela e **não envia os dados**.
