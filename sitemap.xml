@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://[PREENCHER-DOMINIO]/</loc></url>
   <url><loc>https://[PREENCHER-DOMINIO]/servicos</loc></url>
+  <url><loc>https://[PREENCHER-DOMINIO]/cases</loc></url>
   <url><loc>https://[PREENCHER-DOMINIO]/contato</loc></url>
   <url><loc>https://[PREENCHER-DOMINIO]/faq</loc></url>
-  <!-- [PREENCHER] Inclua a rota /cases quando a página tiver cases reais e sem noindex. -->
 </urlset>

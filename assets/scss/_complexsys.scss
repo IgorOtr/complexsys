@@ -1714,104 +1714,70 @@ svg use {
 // Cases --------------------------------------------------------------
 .cxs-cases {
     .section-inner { padding: 80px 56px; }
-    .cxs-cases-empty {
-        max-width: 620px;
-        margin: 0 auto 72px;
-        text-align: center;
-        .cxs-cases-empty-icon {
-            width: 72px;
-            height: 72px;
-            margin: 0 auto 24px;
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--color-primary-soft);
-            color: $cxs-roxo;
-            svg { width: 34px; height: 34px; }
-        }
-        h2 {
-            font-size: clamp(28px, 3.4vw, 40px);
-            font-weight: 700;
-            text-transform: none;
-            letter-spacing: -0.02em;
-            color: var(--color-heading-1);
-            margin-bottom: 12px;
-        }
-        .desc { font-size: 18px; margin-bottom: 28px; }
-        .wpr-btn { margin: 0 auto; }
-    }
-    .cxs-case-format {
-        border-top: 1px solid $cxs-linha;
-        padding-top: 48px;
-        .cxs-case-format-title {
-            text-align: center;
-            font-family: var(--font-primary);
-            font-size: 13px;
-            letter-spacing: .06em;
-            font-weight: 600;
-            color: var(--color-body-1);
-            margin-bottom: 28px;
-        }
-        ol {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 16px;
-            margin: 0;
-            padding: 0;
-            list-style: none;
-        }
-        li {
-            padding: 28px 24px;
-            border: 1px solid $cxs-linha;
-            span { font-family: var(--font-primary); font-weight: 600; color: $cxs-roxo; }
-            h3 {
-                font-family: var(--font-secondary);
-                font-size: 22px;
-                font-weight: 700;
-                text-transform: none;
-                letter-spacing: 0;
-                margin: 10px 0 6px;
-                color: var(--color-heading-1);
-            }
-            p { margin: 0; }
-        }
-    }
-    // Modelo de card para quando houver cases reais
-    .cxs-cases-grid {
+    .cxs-case {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 24px;
-        margin-bottom: 72px;
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        gap: 56px;
+        align-items: center;
+        & + .cxs-case {
+            margin-top: 72px;
+            padding-top: 72px;
+            border-top: 1px solid $cxs-linha;
+        }
+        // Imagem alterna de lado no desktop
+        &:nth-child(even) {
+            grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+            .cxs-case-media { order: 2; }
+        }
     }
-    .cxs-case-card {
-        padding: 32px;
-        border: 1px solid $cxs-linha;
+    .cxs-case-media {
+        overflow: hidden;
         border-radius: 12px;
-        background: #fff;
-        .cxs-case-segment { font-family: var(--font-primary); font-size: 13px; color: $cxs-roxo; font-weight: 600; letter-spacing: .04em; }
-        .cxs-case-title { font-size: 26px; font-weight: 700; text-transform: none; letter-spacing: -0.01em; color: var(--color-heading-1); }
-        .cxs-case-steps {
-            margin: 20px 0;
-            div { padding: 12px 0; border-top: 1px solid $cxs-linha; }
-            dt { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--color-body-1); }
-            dd { margin: 4px 0 0; color: var(--color-heading-1); font-weight: 500; }
-        }
-        .cxs-case-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin: 0;
-            li { padding: 6px 10px; border-radius: 8px; background: var(--color-primary-soft); color: $cxs-roxo; font-size: 13px; font-weight: 600; }
-        }
+        img { display: block; width: 100%; height: auto; }
+    }
+    // Dois prints do mesmo projeto, um abaixo do outro
+    .cxs-case-media-stack {
+        display: grid;
+        gap: 16px;
+        overflow: visible;
+        border-radius: 0;
+        img { border-radius: 12px; }
+    }
+    .cxs-case-segment { font-family: var(--font-primary); font-size: 13px; color: $cxs-roxo; font-weight: 600; letter-spacing: .04em; margin-bottom: 8px; }
+    .cxs-case-title { font-size: clamp(28px, 3vw, 38px); font-weight: 700; text-transform: none; letter-spacing: -0.02em; line-height: 1.15; color: var(--color-heading-1); margin: 0; }
+    .cxs-case-steps {
+        margin: 20px 0;
+        div { padding: 14px 0; border-top: 1px solid $cxs-linha; }
+        div:first-child { border-top: none; }
+        dt { font-family: var(--font-primary); font-size: 14px; font-weight: 600; color: $cxs-roxo; }
+        dd { margin: 4px 0 0; color: var(--color-body-1); font-size: 17px; line-height: 1.5; }
+        strong { color: var(--color-heading-1); font-weight: 700; }
+    }
+    .cxs-case-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        li { margin: 0; padding: 6px 10px; border-radius: 8px; background: var(--color-primary-soft); color: $cxs-roxo; font-size: 13px; font-weight: 600; }
+    }
+    .cxs-link-arrow { margin-top: 24px; }
+}
+
+@media only screen and (max-width: 1199px) {
+    .cxs-cases .cxs-case,
+    .cxs-cases .cxs-case:nth-child(even) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        .cxs-case-media { order: 0; }
     }
 }
 
 @media only screen and (max-width: 767px) {
     .cxs-cases {
-        .section-inner { padding: 56px 20px; }
-        .cxs-case-format ol,
-        .cxs-cases-grid { grid-template-columns: 1fr; }
+        .section-inner { padding: 24px 20px 48px; }
+        .cxs-case + .cxs-case { margin-top: 48px; padding-top: 48px; }
     }
 }
 
